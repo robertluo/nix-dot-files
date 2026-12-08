@@ -70,10 +70,10 @@ hardcoding one, so the same command is correct on every machine. Hardcoding
   against our `nixpkgs`, and `mkPkgs` admits it through an
   `allowUnfreePredicate` naming that one package rather than `allowUnfree`
 - `jolt` is not in the index either, and is a `flake = false` input
-  (`git+https://…?ref=refs/tags/<release>&submodules=1`, since the build needs
-  its `vendor/` submodules). It is pinned to a release tag rather than `main`,
-  so `nix flake update` leaves it alone; bumping it means editing the tag in
-  the URL, then `nix flake update jolt`. Its `flake.nix` declares `self.submodules = true`, which Lix
+  (`git+https://…?ref=main&submodules=1`, since the build needs its
+  `vendor/` submodules). It tracks the `main` branch rather than a release tag,
+  because jolt moves quickly: `nix flake update` (or `nix flake update jolt`
+  alone) advances it to the branch tip, and the lock records the exact rev. Its `flake.nix` declares `self.submodules = true`, which Lix
   refuses without the experimental `flake-self-attrs` feature, so the overlay
   imports that file and calls `outputs` itself, handing it our package set as
   `nixpkgs.legacyPackages`. Upstream builds only `x86_64-linux` and

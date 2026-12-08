@@ -75,17 +75,17 @@
     "jolt": {
       "flake": false,
       "locked": {
-        "lastModified": 1795161288,
-        "narHash": "sha256-brSgvmfNnWWimeHwzJzOHkRWZpMvcaJb9tk5D4GNQPg=",
-        "ref": "refs/tags/v0.8.28",
-        "rev": "1b33066fdfbd5003de5556fde16d0c70d80423e4",
-        "revCount": 5653,
+        "lastModified": 1796712443,
+        "narHash": "sha256-ZNya8QoUIL4IDoLExhJmoNcBJlBre/rD6vW0gAGullI=",
+        "ref": "main",
+        "rev": "c1152c7ad021af424fbba96bdff1c6677c425dba",
+        "revCount": 7054,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/jolt-lang/jolt"
       },
       "original": {
-        "ref": "refs/tags/v0.8.28",
+        "ref": "main",
         "submodules": true,
         "type": "git",
         "url": "https://github.com/jolt-lang/jolt"

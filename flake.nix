@@ -20,8 +20,9 @@
     # Not a flake input: jolt's flake.nix sets `self.submodules = true`, which
     # Lix rejects unless the experimental `flake-self-attrs` feature is on.
     # Taking the source (with its vendor/ submodules) and calling its outputs
-    # below keeps every machine on stock settings.
-    jolt.url = "git+https://github.com/jolt-lang/jolt?ref=refs/tags/v0.8.28&submodules=1";
+    # below keeps every machine on stock settings. Tracks `main` (jolt moves
+    # fast), so `nix flake update` advances it; the lock pins the exact rev.
+    jolt.url = "git+https://github.com/jolt-lang/jolt?ref=main&submodules=1";
     jolt.flake = false;
   };
 

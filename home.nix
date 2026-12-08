@@ -156,6 +156,7 @@ in {
     pkgs.tree-sitter
     pkgs.babashka
     (pkgs.jolt or null)
+    pkgs.dolt
     pkgs.mosh
     pkgs.github-cli
     pkgs.doctl
